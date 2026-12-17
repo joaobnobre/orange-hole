@@ -243,7 +243,7 @@ dialog .actions { justify-content: flex-end; }
 .button { gap: .5rem; }
 .button:not(.primary,.danger,.quiet) { border-color: var(--line); box-shadow: 0 1px 2px #24170f0d; }
 .brand { letter-spacing: -.045em; font-size: 1.23rem; }
-.brand img { width: 34px; height: 34px; }
+.login .brand { font-size: 1.5rem; gap: .85rem; }
 .login { background: radial-gradient(ellipse at 50% 20%, #ff863022,transparent 55%), var(--bg); }
 .login-box { padding: clamp(1.25rem, 5vw, 2.25rem); max-width: 29rem; border-radius: 20px; background: var(--surface); box-shadow: 0 20px 64px #50260c0d; border: 1px solid var(--line); }
 .first-run { font-size: .9rem; }
@@ -255,7 +255,6 @@ h2 { font-size: 1.075rem; letter-spacing: -.025em; }
 .panel { border-radius: 16px; box-shadow: 0 2px 4px #38240d04; }
 @media (min-width:801px) {
   .side { background: #1e1d1b; color: #fff; border: none; padding: 2.5rem 1.125rem 1.5rem; gap: 2.625rem; }
-  .side .brand img { background: #2d2722; border-radius: 10px; }
   .side nav { gap: .45rem; }
   .side nav a, .side .button.quiet { gap: .8rem; justify-content: flex-start; color: #cbc8c3; font-size: .92rem; font-weight: 500; min-height: 44px; }
   .side nav a:hover, .side .button.quiet:hover { color: white; background: #ffffff0c; }
@@ -310,7 +309,7 @@ h2 { font-size: 1.075rem; letter-spacing: -.025em; }
   .side nav a { flex-direction: column; gap: .25rem; font-size: .78rem; flex: 1; }
   .side nav { scrollbar-width: thin; }
   .side .brand { font-size: 1rem; }
-  .side .brand img { width: 28px; height: 28px; }
+  .side .brand img { width: 32px; height: 32px; }
   .side .button.quiet { font-size: .82rem; padding: .25rem; }
   .view { gap: 1rem; }
   .activity .panel { padding: 1rem; }

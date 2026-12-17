@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="13" fill="#24170f"/>
-  <circle cx="24" cy="24" r="12" fill="none" stroke="#ff812c" stroke-width="8"/>
-  <path d="M8 30Q12 35 26 29T41 18" stroke="#ffcd85" stroke-width="3" stroke-linecap="round" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Orange Hole">
+  <path d="M60 28C58 7 79 0 104 4C96 22 83 31 60 28Z" fill="#42B555"/>
+  <path d="M60 28Q77 15 93 10Q78 18 72 29Z" fill="#11834A"/>
+  <path d="M59 29C58 15 49 10 32 10C36 24 46 30 59 29Z" fill="#168C4A"/>
+  <circle cx="62" cy="76" r="39" stroke="#FF6710" stroke-width="24"/>
+  <circle cx="62" cy="76" r="31" stroke="#FFE0A0" stroke-width="28"/>
+  <g transform="translate(62 76) rotate(13)">
+    <defs><path id="wedge" d="M-9-40Q0-42.5 9-40Q13-39 11-34L6-23Q5-20 2-20H-2Q-5-20-6-23L-11-34Q-13-39-9-40Z" fill="currentColor"/></defs>
+    <use href="#wedge" transform="rotate(0)" color="#FF9512"/>
+    <use href="#wedge" transform="rotate(45)" color="#FF7A0C"/>
+    <use href="#wedge" transform="rotate(90)" color="#FF9512"/>
+    <use href="#wedge" transform="rotate(135)" color="#FF7A0C"/>
+    <use href="#wedge" transform="rotate(180)" color="#FF9512"/>
+    <use href="#wedge" transform="rotate(225)" color="#FF7A0C"/>
+    <use href="#wedge" transform="rotate(270)" color="#FF9512"/>
+    <use href="#wedge" transform="rotate(315)" color="#FF7A0C"/>
+  </g>
 </svg>
