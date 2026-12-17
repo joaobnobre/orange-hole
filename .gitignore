@@ -1,0 +1,14 @@
+node_modules/
+.wrangler/
+dist/
+.dev.vars*
+.env*
+.smoke-*/
+
+# Local deployment settings and notes
+wrangler.production.jsonc
+wrangler.local.jsonc
+DEPLOY.local.md
+
+# Private dashboard exports
+orange-hole*.json

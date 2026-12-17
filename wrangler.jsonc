@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "orange-hole",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-16",
+  "durable_objects": {"bindings":[{"name":"UDP_DOH","class_name":"UdpDoh"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["UdpDoh"]}],
+  "observability": {"enabled": false},
+  "assets": {"directory": "./public", "binding": "ASSETS", "run_worker_first": ["/dns-query", "/api", "/api/*"]},
+  "d1_databases": [
+    {"binding": "DB", "database_name": "orange-hole", "database_id": "00000000-0000-0000-0000-000000000000"}
+  ],
+  "triggers": {"crons": ["*/15 * * * *"]},
+  "connect": [
+    {"protocol": "tcp", "address": "127.0.0.1", "port": 1053},
+    {"protocol": "udp", "address": "127.0.0.1", "port": 1053, "idle_timeout_ms": 5000, "max_pending_bytes": 16384}
+  ]
+}

@@ -1,0 +1,20 @@
+overrides:
+  workerd: 1.20261216.1
+
+allowBuilds:
+  esbuild: true
+  workerd: true
+  fsevents: false
+
+# Exact versions tested with inbound UDP. Keep the age check for all other releases.
+minimumReleaseAgeExclude:
+  - '@cloudflare/workerd-darwin-64@1.20261216.1'
+  - '@cloudflare/workerd-darwin-arm64@1.20261216.1'
+  - '@cloudflare/workerd-linux-64@1.20261216.1'
+  - '@cloudflare/workerd-linux-arm64@1.20261216.1'
+  - '@cloudflare/workerd-windows-64@1.20261216.1'
+  - '@cloudflare/workers-types@5.20261216.1'
+  - '@cloudflare/workers-utils@0.66.0'
+  - 'miniflare@5.20261210.1'
+  - 'workerd@1.20261216.1'
+  - 'wrangler@4.175.0'

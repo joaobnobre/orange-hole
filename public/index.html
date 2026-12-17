@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>Orange Hole</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <noscript><p class="noscript">Enable JavaScript and reload Orange Hole.</p></noscript>
+
+  <main id="login" class="login">
+    <div class="login-box">
+      <p class="brand"><img src="/favicon.svg" alt="" width="28" height="28">Orange Hole</p>
+      <h1>Sign in to Orange Hole</h1>
+      <form id="login-form" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="admin-token">Admin token</label>
+          <input id="admin-token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="admin-hint login-error">
+          <p id="admin-hint" class="hint">Kept in this tab only. Reload or lock to sign out.</p>
+        </div>
+        <p id="login-error" class="error" role="alert"></p>
+        <button id="login-submit" class="button primary wide">Sign in</button>
+      </form>
+      <details class="first-run">
+        <summary>Where do I find my token?</summary>
+        <p>On your computer, run <code>pnpm run setup</code> and open <code>.dev.vars</code>. Copy only the value after <code>ADMIN_TOKEN=</code>.</p>
+        <p>For a deployed Worker, use the admin token you saved during deployment. Device tokens only work for DNS queries.</p>
+      </details>
+    </div>
+  </main>
+
+  <div id="app" class="app" hidden>
+    <a class="skip" href="#view" id="skip">Skip to content</a>
+    <header class="side">
+      <p class="brand"><img src="/favicon.svg" alt="" width="28" height="28">Orange Hole</p>
+      <nav id="nav" aria-label="Main navigation"></nav>
+      <button id="lock" type="button" class="button quiet">Lock dashboard</button>
+    </header>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
